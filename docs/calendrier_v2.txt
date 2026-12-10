@@ -1,0 +1,10 @@
+titre: Calendrier des séances
+famille: calendrier
+version: 2
+statut: valide
+
+## TP 7
+Séance TP 7 – Date : mercredi 9 décembre 2026. Salle : B14. Horaire : 10h00 – 12h00.
+
+## Examen final
+Examen final : la date sera communiquée ultérieurement par l'enseignante.

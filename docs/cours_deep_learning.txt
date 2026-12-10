@@ -1,0 +1,30 @@
+titre: Cours Deep Learning - Master IADS M2I
+version: 1
+statut: valide
+
+## Introduction au Deep Learning
+Le Deep Learning (apprentissage profond) est une branche du Machine Learning qui utilise des réseaux de neurones artificiels comportant de nombreuses couches. Il apprend automatiquement des représentations de plus en plus abstraites des données (pixels, mots, sons). Il est particulièrement efficace sur de grands volumes de données non structurées : images, texte, audio. Il nécessite en général beaucoup de données et de puissance de calcul, souvent fournie par des GPU.
+
+## Le neurone artificiel et les fonctions d'activation
+Un neurone artificiel calcule une somme pondérée de ses entrées (x1, x2, ..., xn) avec des poids (w1, w2, ..., wn) et un biais b, puis applique une fonction d'activation : sortie = f(w1*x1 + ... + wn*xn + b).
+Principales fonctions d'activation : la sigmoïde (sortie entre 0 et 1, utilisée pour les probabilités binaires), tanh (sortie entre -1 et 1), ReLU (max(0, x), la plus utilisée dans les couches cachées car simple et efficace contre la disparition du gradient) et softmax (transforme un vecteur en distribution de probabilités, utilisée en sortie pour la classification multi-classes).
+
+## Fonction de perte et descente de gradient
+La fonction de perte mesure l'écart entre la prédiction du modèle et la valeur réelle. Pour la régression, on utilise l'erreur quadratique moyenne (MSE). Pour la classification, on utilise l'entropie croisée (cross-entropy).
+La descente de gradient met à jour les poids dans la direction opposée au gradient de la perte : w = w - η * gradient, où η est le taux d'apprentissage (learning rate). Un taux trop grand fait diverger l'apprentissage, un taux trop petit le rend très lent. La variante la plus utilisée est la descente de gradient par mini-lots (mini-batch). L'optimiseur Adam adapte le taux d'apprentissage pour chaque poids.
+
+## La rétropropagation du gradient
+La rétropropagation (backpropagation) est l'algorithme qui calcule le gradient de la fonction de perte par rapport à chaque poids du réseau. Elle repose sur la règle de dérivation en chaîne : on calcule d'abord la sortie (passe avant, forward pass), puis on propage l'erreur de la dernière couche vers la première (passe arrière, backward pass). Les gradients obtenus servent ensuite à mettre à jour les poids avec la descente de gradient. Dans les réseaux très profonds, le gradient peut devenir très petit (problème de disparition du gradient) ou très grand (explosion du gradient).
+
+## Les réseaux convolutifs (CNN)
+Les réseaux convolutifs (CNN) sont conçus pour les images. Une couche de convolution applique des filtres (noyaux) partagés sur toute l'image pour détecter des motifs locaux : bords, textures, formes. Le partage des poids réduit fortement le nombre de paramètres. Une couche de pooling (par exemple max pooling) réduit la taille des cartes de caractéristiques et apporte une invariance aux petites translations. Un CNN typique enchaîne convolution, activation ReLU, pooling, puis des couches entièrement connectées pour la classification. Exemples d'architectures : LeNet, AlexNet, VGG, ResNet.
+
+## Les réseaux récurrents (RNN, LSTM) et les Transformers
+Les réseaux récurrents (RNN) traitent des séquences (texte, séries temporelles) en conservant un état caché qui résume le passé. Ils souffrent de la disparition du gradient sur les longues séquences. Les LSTM et les GRU résolvent en partie ce problème grâce à des portes (porte d'entrée, d'oubli et de sortie) qui contrôlent l'information mémorisée.
+Les Transformers remplacent la récurrence par le mécanisme d'attention (self-attention), qui permet à chaque mot de se relier directement à tous les autres. Ils se parallélisent bien et sont à la base des modèles de langage modernes (BERT, GPT).
+
+## Surapprentissage et régularisation
+Le surapprentissage (overfitting) apparaît quand le modèle mémorise les données d'entraînement et généralise mal : l'erreur d'entraînement est faible mais l'erreur de validation est élevée. Pour le réduire : plus de données ou augmentation de données, régularisation L2 (weight decay), dropout (désactivation aléatoire de neurones pendant l'entraînement, par exemple avec une probabilité de 0,5), arrêt précoce (early stopping) basé sur la perte de validation, et normalisation par lots (batch normalization). On sépare toujours les données en ensembles d'entraînement, de validation et de test.
+
+## Évaluation et organisation du module
+Le module Deep Learning comporte 5 séances de 3 heures. L'évaluation comprend un mini-projet de classification d'images avec un CNN et un examen écrit final. Les métriques courantes en classification sont l'exactitude (accuracy), la précision, le rappel (recall) et le score F1.

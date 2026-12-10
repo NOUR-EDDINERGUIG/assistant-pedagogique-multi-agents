@@ -1,0 +1,22 @@
+titre: Support de cours - Intelligence Artificielle Agentique
+famille: cours
+version: 1
+statut: valide
+
+## Agent IA
+Un agent IA est un système fondé sur un modèle de langage qui perçoit une demande, raisonne, utilise des outils et agit pour atteindre un objectif, en conservant un contexte.
+
+## Prompt système
+Le prompt système définit le rôle, le public, les tâches autorisées, les limites, le ton et la langue de l'agent. Il fixe aussi les règles de comportement et la structure de réponse.
+
+## Zero-Shot et Few-Shot
+Le prompting Zero-Shot donne une instruction sans aucun exemple. Le prompting Few-Shot ajoute quelques exemples (au moins un par catégorie) pour guider le modèle et améliorer la fiabilité de la sortie.
+
+## Prompt Chaining
+Le Prompt Chaining découpe une tâche complexe en plusieurs prompts successifs : la sortie de chaque étape devient l'entrée de la suivante (analyse, recherche, vérification, réponse, citation des sources).
+
+## Gestion du contexte
+La gestion du contexte consiste à ne fournir au modèle que les passages utiles à la question, à conserver la mémoire de la conversation et à résumer la session pour la reprendre dans une nouvelle conversation.
+
+## Outils et function calling
+Un agent peut appeler des outils, par exemple une recherche dans les fichiers (file search), pour retrouver des passages documentaires avant de répondre.

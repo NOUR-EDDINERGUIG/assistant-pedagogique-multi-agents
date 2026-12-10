@@ -1,0 +1,16 @@
+titre: Descriptif du module Intelligence Artificielle Agentique
+famille: descriptif
+version: 1
+statut: valide
+
+## Présentation
+Module : Intelligence Artificielle Agentique, Master IADS – M2I, semestre S3. Enseignante responsable : Prof. Imane Lahbari. Public : étudiants de Master en informatique.
+
+## Contenu
+Le module couvre les agents IA, l'ingénierie des prompts, la gestion du contexte, les workflows multi-étapes et l'utilisation d'outils.
+
+## Évaluation
+Évaluation : contrôle continu (comptes rendus de TP) pour 40 % de la note et examen final pour 60 % de la note.
+
+## Contact
+Questions pédagogiques sur le module, les TP et les examens : Prof. Imane Lahbari.

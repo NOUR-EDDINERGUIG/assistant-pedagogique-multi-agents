@@ -1,0 +1,14 @@
+titre: FAQ du module
+famille: faq
+version: 1
+statut: valide
+
+## Accès au support de TP
+Le support de TP est disponible sur la plateforme pédagogique, rubrique Module IA Agentique > TP. En cas de blocage d'accès, contacter le service informatique de la filière.
+
+## Absence à une séance
+Absence à une séance : le justificatif est à remettre au service de la scolarité.
+
+## Dépôt des comptes rendus
+@sujet: delai_depot
+Dépôt des comptes rendus de TP : avant la séance suivante.

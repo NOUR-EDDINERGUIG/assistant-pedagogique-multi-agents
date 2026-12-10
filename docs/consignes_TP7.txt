@@ -1,0 +1,14 @@
+titre: Consignes du TP 7
+famille: consignes_tp7
+version: 1
+statut: valide
+
+## Objectif
+TP 7 : créer et configurer un agent IA assistant pédagogique pour les étudiants de Master en informatique.
+
+## Livrables
+Livrables du TP 7 : lien ou accès à l'agent, prompt système final, documents utilisés, résultats des tests et schéma du workflow.
+
+## Dépôt
+@sujet: delai_depot
+Dépôt du compte rendu du TP 7 : dans les 48 heures suivant la séance.

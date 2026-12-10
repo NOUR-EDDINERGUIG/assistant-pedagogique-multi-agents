@@ -1,0 +1,8 @@
+titre: Calendrier des séances (ancienne version)
+famille: calendrier
+version: 1
+statut: obsolète
+remplace_par: calendrier_v2.txt
+
+## TP 7
+Séance TP 7 – Date : mercredi 2 décembre 2026. Salle : B12.
